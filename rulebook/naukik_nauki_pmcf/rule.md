@@ -1,7 +1,7 @@
 ![](header.svg)
 
 <div class="small">
-jepam at zawaim pulecit pi mi cet lauzait pemecepe leti cepkulante.
+epam-at-zawaim pulecit pi mi cet lauzait pemecepe leti cepkulante.
 </div>
 
 <div class="lead">
@@ -83,7 +83,7 @@ lucit kopzo pi lauzait dat pi kaceit kaleti dat jo inimoc molipleti nauki.
 **mena** - nuwaxecleti dec at waxecleti 3leti kin leti
 
 ![](drat.svg)
-
+HHH
 ekcait pi lucit kileleti nutok leti jumin pi letit 3lt bapala. (jo jumin bapala molip pi letit lukxe leti.)
 
 ### lucit nutok leti enja (1lt o 0lt nole)
@@ -96,7 +96,7 @@ jo lucit nucti leti nole delu lucit jo nauki mol nucti. (nip delu lucit jo nauki
 **letit late** (nip cene jo axeleti nole) - letit jo nauki mol aucleti nucti pi tudeit jo nauki leti ecki. (1lt nucti e 1lt late.) co cene lucit 2lt nauki. co cene nip tudeit nucti.
 
 ## mokonca
-**dokit kaxel** - letit atakecleti 1lt bapala. co lucit jo nauki mol 1lt nucti pi letit atakecleti 1lt bapala. co cene mak-mak it ka.
+**dokit kaxel** - letit atakecleti 1lt bapala. co lucitH jo nauki mol 1lt nucti pi letit atakecleti 1lt bapala. co cene mak-mak it ka.
 
 co delu letit jumin leti bapala. bapala molip jo jumin pi letit lukxe leti.
 

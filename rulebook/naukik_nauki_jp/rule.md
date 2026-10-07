@@ -5,7 +5,7 @@
 </div>
 
 <div class="pemecepe">
-jepam-at-zawaim at nicnuc pamecit pi mi cet lauzait kaleti cepkulante. lap mol jo nippon pi cene lucit ka. 
+epam-at-zawaim at nicnuc pamecit pi mi cet lauzait kaleti cepkulante. lap mol jo nippon pi cene lucit ka. 
 </div>
 
 <div class="lead">
