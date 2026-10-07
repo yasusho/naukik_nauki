@@ -118,7 +118,7 @@ co delu letit jumin leti bapala. bapala molip jo jumin pi letit lukxe leti.
      
 # 6. belpic leti lucuc leti nole
 
-1lt lata leti jo nauki leti ecki mol nucti e **20** o xep pi belpic pac e lucuc. **xeplata leti laip** leti lata it dije pi belpic e lucuc.
+1lt lata leti jo nauki leti ecki mol nucti e **2?** o xep pi belpic pac e lucuc. **xeplata leti laip** leti lata it dije pi belpic e lucuc.
 kinpit launza jo auc leti late pi letit cet jo auc leti lata molkait. (cet mol pi cileti aucleti lata delu e molka.)
 
 **launza jo auc leti late** - jo nauki 2lt nucti mol pi letit 1lt late leti julo. mak-mak kinpit ka.
