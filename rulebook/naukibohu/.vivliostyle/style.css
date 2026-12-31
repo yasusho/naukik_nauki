@@ -1,0 +1,77 @@
+@charset "utf-8";
+@import "reset.css";
+
+@font-face {
+  font-family: "naunaccú";
+  src: url("./fonts/naunaccú.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "náḷa";
+  src: url("./fonts/náḷa.ttf") format("truetype");
+}
+
+@page {
+  size: 182mm 257mm;
+  margin: 10mm 10mm;
+  @bottom-center {
+    content: none;
+  }
+}
+
+html {
+  font-family: "naunaccú";
+  font-size: 11Q;
+  line-height: 1.6;
+  color: #000;
+}
+
+.center {
+  text-align: center;
+}
+
+.center img {
+  display: block;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  font-family: "náḷa", sans-serif;
+  font-weight: normal;
+}
+
+h1 {
+  font-size: 16Q;
+  margin: 0 0 0.6rem 0;
+}
+
+h2 {
+  font-size: 13Q;
+  text-align: center;
+  margin: 0.9rem 0 0.25rem 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.15rem;
+}
+
+h3 {
+  font-size: 13Q;
+  margin: 0.9rem 0 0.25rem 0;
+}
+
+.nala-center {
+  font-family: "náḷa", sans-serif;
+  font-size: 13Q;
+  text-align: center;
+  margin: 0.9rem 0 0.25rem 0;
+}
+
+p {
+  margin: 0 0 0.3rem 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 0.6rem 0;
+}
+

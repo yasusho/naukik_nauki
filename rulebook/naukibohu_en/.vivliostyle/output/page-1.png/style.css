@@ -1,0 +1,83 @@
+@charset "utf-8";
+
+@page {
+  size: 182mm 257mm;
+  margin: 6.5mm 8mm;
+  @bottom-center {
+    content: none;
+  }
+}
+
+html {
+  font-family: "Times New Roman", Times, "源ノ明朝", serif;
+  font-size: 7.7pt;
+  line-height: 1.12;
+  color: #000;
+}
+
+.center,
+.center p {
+  text-align: center;
+}
+
+.center img {
+  display: block;
+  margin: 0 auto;
+}
+
+h1, h2, h3 {
+  font-family: Arial, "Helvetica Neue", "源ノ角ゴシック", sans-serif;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 11.5pt;
+  margin: 0 0 0.2rem 0;
+}
+
+h2 {
+  font-size: 8.5pt;
+  text-align: center;
+  margin: 0.28rem 0 0.08rem 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.03rem;
+}
+
+h3 {
+  font-size: 8pt;
+  margin: 0.2rem 0 0.05rem 0;
+}
+
+.nala-center {
+  width: fit-content;
+  max-width: 70%;
+  margin: 0.25rem auto 0 auto;
+}
+
+.nala-center,
+.nala-center p {
+  font-family: Arial, "Helvetica Neue", "源ノ角ゴシック", sans-serif;
+  font-size: 8pt;
+  text-align: center;
+  line-height: 1.1;
+  font-weight: bold;
+}
+
+.nala-citation {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 6.8pt;
+  text-align: right !important;
+  margin: 0.03rem 0 0 0 !important;
+  font-weight: normal;
+}
+
+p {
+  margin: 0 0 0.12rem 0;
+  text-align: justify;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 0.2rem 0;
+}

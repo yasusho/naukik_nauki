@@ -1,0 +1,17 @@
+{
+  "name": "naukibou",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "convert": "node convert-numbers.js index.md",
+    "prebuild": "npm run convert",
+    "preview": "npm run convert && vivliostyle preview index.md",
+    "build": "vivliostyle build",
+    "postbuild": "pdftoppm -png -r 600 output/book.pdf output/page"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,27 @@
+{
+  "@context": [
+    "https://schema.org",
+    "https://www.w3.org/ns/pub-context"
+  ],
+  "type": "Book",
+  "conformsTo": "https://github.com/vivliostyle/vivliostyle-cli",
+  "name": "nauki-rulebook",
+  "author": "nauki",
+  "inLanguage": "ja",
+  "dateModified": "2026-10-16T09:00:38.974Z",
+  "readingOrder": [
+    {
+      "url": "index.html",
+      "name": "Ancient Bhaats and Salt"
+    }
+  ],
+  "resources": [
+    "header.svg",
+    "naukibohu_jp/header.svg",
+    "naukibohu_jp/output/page-1.png",
+    "naukibohu_jp/style.css",
+    "output/page-1.png",
+    "style.css"
+  ],
+  "links": []
+}
